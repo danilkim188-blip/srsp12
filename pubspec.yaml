@@ -1,0 +1,19 @@
+name: my_ai_assistant
+description: Учебное мобильное приложение «Мой AI-помощник».
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5
+  http: ^1.5.0
+  image_picker: ^1.2.0
+  shared_preferences: ^2.5.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true

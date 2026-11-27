@@ -1,0 +1,16 @@
+{
+  "name": "my-ai-assistant-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.16.0",
+    "express-rate-limit": "^8.0.0"
+  }
+}
